@@ -2,7 +2,21 @@
 
 **Computer Science BEng student at AGH University of Krakow · GPA 4.32/5.00**
 
-I'm interested in systems programming, backend engineering, and applied AI. I'm currently studying Java, Spring Boot, C, Python, SQL, and computer science fundamentals.
+I’m looking for software engineering internships, especially in backend and systems. I’m interested in applied AI and currently studying Java, Spring Boot, and SQL.
+
+<a href="https://ivanshevchuk0.github.io/#contact">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-contact-dark.svg">
+    <img src="assets/link-contact-light.svg" alt="Contact Ivan about internships" width="140" height="44">
+  </picture>
+</a>
+&nbsp;
+<a href="https://ivanshevchuk0.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg">
+    <img src="assets/link-portfolio-light.svg" alt="Portfolio" width="140" height="44">
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-art-dark.svg">
@@ -25,17 +39,3 @@ A parallel sorter with a serial merge and correctness tests against `qsort`. For
 
 *Python · OpenCV · NumPy*\
 A webcam pipeline for HSV segmentation, mask refinement, and compositing. In synthetic-frame benchmarks, p95 processing latency rose from 18.81 ms at 720p to 39.12 ms at 1080p.
-
-<a href="https://ivanshevchuk0.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg">
-    <img src="assets/link-portfolio-light.svg" alt="Portfolio" width="140" height="44">
-  </picture>
-</a>
-&nbsp;
-<a href="https://ivanshevchuk0.github.io/#contact">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-contact-dark.svg">
-    <img src="assets/link-contact-light.svg" alt="Contact Ivan" width="140" height="44">
-  </picture>
-</a>
