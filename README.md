@@ -1,79 +1,11 @@
 # Ivan Shevchuk
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg">
-  <img src="assets/code-light.svg" alt="" width="22%" align="right">
-</picture>
+I'm a Computer Science BEng student at AGH University of Krakow (GPA 4.32/5.00). I'm interested in systems programming, backend engineering, and applied AI. I'm currently studying Java, Spring Boot, C, Python, SQL, and computer science fundamentals.
 
-**Computer Science Student · Aspiring Backend Software Engineer**
+## Selected projects
 
-I’m a second-year Computer Science student at **AGH University of Krakow**, building practical software and developing my backend engineering skills. Currently working with **Python and TypeScript**, with a focus on learning **Java and SQL**.
+- **[Sealdesk](https://github.com/ivanshevchuk0/Sealdesk)** — A HackYeah team project for the Goldman Sachs challenge. The Python and FastAPI gateway enforces tool policies outside the agent. I [extended request inspection and blocked dispatch when audit integrity checks fail](https://github.com/ivanshevchuk0/Sealdesk/commit/bb1525a067124a06da9141b4228759bd8ee8d843).
+- **[pthread-sort-scaling](https://github.com/ivanshevchuk0/pthread-sort-scaling)** — A parallel sorter in C with POSIX threads, a serial merge, and tests against `qsort`. For 65,536 elements and 16 workers, changing the partition from 256 to 64 subarrays cut median runtime from 51.63 ms to 24.40 ms.
+- **[VisionLab](https://github.com/ivanshevchuk0/VisionLab)** — A webcam pipeline for HSV segmentation, mask refinement, and compositing with Python, OpenCV, and NumPy. In synthetic-frame benchmarks, p95 processing latency rose from 18.81 ms at 720p to 39.12 ms at 1080p.
 
-<br clear="right">
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/card-focus-compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-focus-dark.svg">
-  <img src="assets/card-focus-light.svg" alt="Focus: Java, SQL, Backend Engineering" width="250">
-</picture> &nbsp; <picture>
-  <source media="(max-width: 600px)" srcset="assets/card-stack-compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-stack-dark.svg">
-  <img src="assets/card-stack-light.svg" alt="Experience with: Python, TypeScript, React, FastAPI" width="250">
-</picture> &nbsp; <picture>
-  <source media="(max-width: 600px)" srcset="assets/card-work-compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-work-dark.svg">
-  <img src="assets/card-work-light.svg" alt="Open to: Internships, Trainee and Junior Roles" width="250">
-</picture>
-
-## <picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/section-code-dark.svg">  <img src="assets/section-code-light.svg" alt="" width="26"></picture> Tech stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-java-dark.svg">
-  <img src="assets/tech-java-light.svg" alt="Java" width="112">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-python-dark.svg">
-  <img src="assets/tech-python-light.svg" alt="Python" width="112">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-typescript-dark.svg">
-  <img src="assets/tech-typescript-light.svg" alt="TypeScript" width="132">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-react-dark.svg">
-  <img src="assets/tech-react-light.svg" alt="React" width="112">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-fastapi-dark.svg">
-  <img src="assets/tech-fastapi-light.svg" alt="FastAPI" width="112">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-sql-dark.svg">
-  <img src="assets/tech-sql-light.svg" alt="SQL" width="112">
-</picture>
-
-## <picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/section-rocket-dark.svg">  <img src="assets/section-rocket-light.svg" alt="" width="26"></picture> Current focus
-
-- **API design, architecture, and testing**.
-- **AI/ML integration**, longer term.
-
-## <picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/section-link-dark.svg">  <img src="assets/section-link-light.svg" alt="" width="26"></picture> Links
-
-<a href="https://ivanshevchuk0.github.io/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg">
-  <img src="assets/link-portfolio-light.svg" alt="Portfolio" width="180">
-</picture>
-</a>
-<a href="https://github.com/ivanshevchuk0">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg">
-  <img src="assets/link-github-light.svg" alt="GitHub repositories" width="180">
-</picture>
-</a>
-<a href="https://ivanshevchuk0.github.io/#contact">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/link-contact-dark.svg">
-  <img src="assets/link-contact-light.svg" alt="Contact Ivan" width="180">
-</picture>
-</a>
+[Portfolio](https://ivanshevchuk0.github.io/) · [Contact](https://ivanshevchuk0.github.io/#contact)
