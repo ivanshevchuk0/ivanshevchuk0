@@ -23,6 +23,8 @@ I’m looking for software engineering internships, especially in backend and sy
   <img src="assets/project-art-light.svg" alt="" width="948">
 </picture>
 
+[Engineering case studies](https://ivanshevchuk0.github.io/projects/) · [Technical writing](https://ivanshevchuk0.github.io/writing/) · [LinkedIn](https://www.linkedin.com/in/ivan-shevchuk-7b3484342/)
+
 ## Selected projects
 
 ### [Sealdesk](https://github.com/ivanshevchuk0/Sealdesk)
@@ -33,9 +35,9 @@ A HackYeah team project for the Goldman Sachs challenge. The gateway enforces to
 ### [pthread-sort-scaling](https://github.com/ivanshevchuk0/pthread-sort-scaling)
 
 *C · POSIX threads*\
-A parallel sorter with a serial merge and correctness tests against `qsort`. For 65,536 elements and 16 workers, changing the partition from 256 to 64 subarrays cut median runtime from 51.63 ms to 24.40 ms in the recorded benchmark.
+A parallel sorter with a serial merge and correctness tests against `qsort`. For 65,536 elements and 16 workers, changing the partition from 256 to 64 subarrays cut median runtime from 51.63 ms to 24.40 ms in the recorded benchmark. [Scan versus heap merge](https://ivanshevchuk0.github.io/projects/pthread-sort-scaling/)
 
 ### [VisionLab](https://github.com/ivanshevchuk0/VisionLab)
 
 *Python · OpenCV · NumPy*\
-A webcam pipeline for HSV segmentation, mask refinement, and compositing. In synthetic-frame benchmarks, p95 processing latency rose from 18.81 ms at 720p to 39.12 ms at 1080p.
+A webcam pipeline for HSV segmentation, mask refinement, and compositing. In synthetic-frame benchmarks, p95 processing latency rose from 18.81 ms at 720p to 39.12 ms at 1080p. [Region-of-interest experiment](https://ivanshevchuk0.github.io/projects/visionlab/)
