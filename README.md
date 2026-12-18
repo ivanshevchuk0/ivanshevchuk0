@@ -1,5 +1,7 @@
 # Ivan Shevchuk
 
+Іван Шевчук · Kraków, Poland · [Personal website](https://ivanshevchuk.dev/)
+
 **Computer Science BEng student at AGH University of Krakow · GPA 4.32/5.00**
 
 I’m looking for software engineering internships, especially in backend and systems. I’m interested in applied AI and currently studying Java, Spring Boot, and SQL.
